@@ -16,7 +16,7 @@ export async function generateMetadata({ params }) {
   }
 
   return {
-    title: `Book ${event.title} with ${event.user.name} | Your App Name`,
+    title: `Book ${event.title} with ${event.user.name} | Samarcal`,
     description: `Schedule a ${event.duration}-minute ${event.title} event with ${event.user.name}.`,
   };
 }

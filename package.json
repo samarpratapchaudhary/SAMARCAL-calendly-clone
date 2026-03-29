@@ -1,5 +1,5 @@
 {
-  "name": "calendly-clone",
+  "name": "samarcal",
   "version": "0.1.0",
   "private": true,
   "scripts": {
@@ -11,7 +11,7 @@
   },
   "dependencies": {
     "@clerk/clerk-sdk-node": "^5.0.34",
-    "@clerk/nextjs": "^5.3.7",
+    "@clerk/nextjs": "^5.7.5",
     "@hookform/resolvers": "^3.9.0",
     "@prisma/client": "^5.19.0",
     "@radix-ui/react-avatar": "^1.1.0",
